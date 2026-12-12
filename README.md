@@ -73,7 +73,7 @@ Threat Actor Username Search: https://threatactorusernames.com/: Search through 
 
 user-scanner: https://github.com/kaifcodec/user-scanner.git: Check a username's presence across dev/social/gaming/creator site
 
-User Search: https://www.usersearch.org/: Find someone by username, email, phone number or picture across Social Networks, Dating Sites, Forums, Crypto Forums, Chat Sites and Blogs, 3000+ sites Supported!
+UserSearch: https://usersearch.com/ - Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
 
 User Searcher: https://www.user-searcher.com/: User-Searcher is a powerful and free tool to help you search username in 2000+ websites.
 
